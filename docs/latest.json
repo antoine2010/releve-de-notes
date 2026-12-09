@@ -1,6 +1,6 @@
 {
   "version": "1.0.2",
   "download_url": "https://github.com/antoine2010/releve-de-notes/releases/latest/download/ReleveDeNotes_Setup.exe",
-  "sha256": "854810ed51321838ebfdd7b4810a03a4b923192d2c7eef0bf0dcbdce7723a596",
+  "sha256": "4b95aaa2c34e66f06e5bc344a902302d8a8884206789d06ad6151f690516049c",
   "release_notes": "Les mises à jour peuvent maintenant être téléchargées et installées directement depuis l’application, avec vérification du fichier avant installation. L’application se relance automatiquement après la mise à jour."
 }
