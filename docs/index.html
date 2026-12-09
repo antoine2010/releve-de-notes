@@ -1,131 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Relevé de Notes - Application Scolaire</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101721">
+    <meta name="description" content="Téléchargez Relevé de Notes, une application Windows pour organiser les notes, calculer les moyennes et préparer des bulletins scolaires.">
+    <title>Relevé de Notes — Vos résultats, en un clin d'œil</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
-    <!-- Barre de navigation -->
-    <header class="navbar">
-        <div class="container nav-container">
-            <div class="logo">
-                <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 17 24 8l17 9-17 9-17-9Zm6 5v9c6 5 16 5 22 0v-9l-11 6-11-6Zm28-2v11h3V18l-3 2Z" fill="currentColor"/></svg></span>
-                <span class="logo-text">Relevé de Notes</span>
+    <header class="site-header"><div class="shell header-inner">
+        <a class="brand" href="#accueil"><span class="brand-mark">R</span><span>Relevé <span class="brand-light">de Notes</span></span></a>
+        <nav class="main-nav"><a href="#fonctionnalites">Fonctionnalités</a><a href="#a-propos">À propos</a><a class="nav-download" href="#telecharger">Télécharger ↗</a></nav>
+    </div></header>
+    <main>
+        <section class="hero" id="accueil"><div class="shell hero-grid">
+            <div class="hero-copy"><p class="eyebrow">● Simplement mieux organisé</p>
+                <h1>Les résultats scolaires,<br><span>plus clairs que jamais.</span></h1>
+                <p class="hero-description">Rassemblez les notes, suivez les moyennes et créez des relevés prêts à imprimer. Tout au même endroit, dans une application pensée pour Windows.</p>
+                <div class="hero-actions"><a class="button button-primary" id="download-link" href="https://github.com/antoine2010/releve-de-notes/releases/latest/download/ReleveDeNotes_Setup.exe">↓ Télécharger pour Windows</a><a class="button button-quiet" href="#fonctionnalites">Découvrir l’application ↓</a></div>
+                <div class="hero-meta"><span id="version-label">Application Windows</span><span>Windows 10 et 11</span><span>Gratuit</span></div>
             </div>
-            <nav>
-                <a href="#features">Fonctionnalités</a>
-                <a href="#about">À propos</a>
-                <a href="#download" class="btn-download-small">Télécharger</a>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Section Principale (Hero) -->
-    <section class="hero">
-        <div class="container hero-container">
-            <div class="hero-text">
-                <span class="badge" id="version-label">Application Windows</span>
-                <h1>Gérez vos notes et bulletins scolaires en toute simplicité</h1>
-                <p>Une solution complète pour le suivi des notes, le calcul automatique des moyennes, l'export sous Excel et la génération de relevés imprimables.</p>
-                <div class="hero-buttons">
-                    <a href="https://github.com/antoine2010/releve-de-notes/releases/latest/download/ReleveDeNotes_Setup.exe" id="download-link" class="btn-primary">
-                        <svg class="icon" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
-                        Télécharger pour Windows (.exe)
-                    </a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="app-preview" role="img" aria-label="Aperçu de Relevé de Notes">
-                    <div class="preview-heading">RELEVÉ DE NOTES</div>
-                    <div class="preview-average">15,8 <span>/ 20</span></div>
-                    <div class="preview-subtitle">Moyenne générale</div>
-                    <div class="preview-row"><span>Mathématiques</span><strong>16,5</strong></div>
-                    <div class="preview-row"><span>Français</span><strong>14,0</strong></div>
-                    <div class="preview-row"><span>Sciences</span><strong>17,0</strong></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="download" class="download-section">
-        <div class="container download-card">
-            <div>
-                <h2>Télécharger Relevé de Notes</h2>
-                <p id="download-status">Installateur pour Windows 10 et Windows 11.</p>
-            </div>
-            <a href="https://github.com/antoine2010/releve-de-notes/releases/latest/download/ReleveDeNotes_Setup.exe" id="download-link-secondary" class="btn-primary">Télécharger l'installateur</a>
-        </div>
-    </section>
-
-    <!-- Section Fonctionnalités -->
-    <section id="features" class="features">
-        <div class="container">
-            <h2>Fonctionnalités clés</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">📊</div>
-                    <h3>Calcul Automatique</h3>
-                    <p>Gestion précise des coefficients, calcul des moyennes d'interrogations, de devoirs et de la moyenne générale.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🖨️</div>
-                    <h3>Bulletins Imprimables</h3>
-                    <p>Générez en un clic des relevés de notes professionnels au format HTML, prêts pour l'impression.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📑</div>
-                    <h3>Exportation Excel</h3>
-                    <p>Exportez facilement l'intégralité des résultats et notes au format CSV / Excel.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🌐</div>
-                    <h3>Multilingue & Thèmes</h3>
-                    <p>Basculez facilement entre le Français et l'Anglais, et choisissez entre le mode Sombre et le mode Clair.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Section À propos -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-card">
-                <h2>À propos du projet</h2>
-                <p>Développé par <strong>Antoine de Padoue SEGLA</strong>. L'application est conçue pour offrir un outil moderne, rapide et autonome pour la gestion scolaire sous Windows.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pied de page -->
-    <footer>
-        <div class="container footer-container">
-            <p>© 2026 Relevé de Notes. Tous droits réservés.</p>
-            <p>Développé par Antoine de Padoue SEGLA</p>
-        </div>
-    </footer>
-
-<script>
-    fetch("./latest.json", { cache: "no-store" })
-        .then(response => {
+            <div class="preview-wrap"><div class="app-window"><div class="window-bar">▣ Relevé de Notes <span>● ● ●</span></div><div class="app-content"><aside>▦<br>◷<br>▤<br>⚙</aside><div class="app-main"><small>TABLEAU DE BORD · Année scolaire</small><p>Bonjour !</p><h2>Votre aperçu</h2><div class="app-stats"><div><small>Moyenne générale</small><strong>15,8 <small>/ 20</small></strong><em>↗ Belle progression</em></div><div><small>Matières suivies</small><strong>08</strong></div></div><div class="grade-panel"><b>Dernières notes</b><p>🔹 Mathématiques <span>16,5</span></p><p>🟠 Français <span>14,0</span></p><p>🟢 Sciences <span>17,0</span></p></div></div></div></div><div class="floating-note">✓ Tout est à jour</div></div>
+        </div><div class="shell hero-bottom">UNE VUE D’ENSEMBLE　 ·　 POUR AVANCER SEREINEMENT</div></section>
+        <section class="section features" id="fonctionnalites"><div class="shell">
+            <div class="section-heading"><p class="eyebrow">Tout ce qu’il faut, sans détour</p><h2>Un outil utile au quotidien.</h2><p>De la saisie d’une note à l’impression d’un relevé, les étapes importantes restent simples et accessibles.</p></div>
+            <div class="feature-grid"><article class="feature-card"><span>01</span><h3>Des moyennes automatiques</h3><p>Suivez les résultats par matière et obtenez une moyenne générale avec les coefficients.</p><strong class="feature-visual">15,8　/20　▂ ▄ ▅ ▆ ▇</strong></article><article class="feature-card"><span>02</span><h3>Des relevés prêts à imprimer</h3><p>Préparez un relevé propre, lisible et facile à partager.</p><strong class="feature-visual">▤　Relevé scolaire</strong></article><article class="feature-card"><span>03</span><h3>Des données faciles à exporter</h3><p>Retrouvez vos résultats dans un format tabulaire pratique pour vos autres outils.</p><strong class="feature-visual">CSV　 →　 Excel</strong></article></div>
+        </div></section>
+        <section class="download-section section" id="telecharger"><div class="shell download-panel"><div><p class="eyebrow">Prêt à commencer ?</p><h2>Installez Relevé de Notes.</h2><p id="download-status">Version Windows disponible gratuitement. L’installation comprend une courte licence à lire et accepter.</p><div class="download-details">Windows 10 et 11　 ·　 Fichier .exe　 ·　 Mises à jour proposées dans l’application</div></div><div class="download-action"><a class="button button-primary" id="download-link-secondary" href="https://github.com/antoine2010/releve-de-notes/releases/latest/download/ReleveDeNotes_Setup.exe">↓ Télécharger l’installateur</a><small>Le téléchargement est hébergé sur GitHub.</small></div></div></section>
+        <section class="about-section section" id="a-propos"><div class="shell about-grid"><div><p class="eyebrow">À propos du projet</p><h2>Conçu pour garder le cap.</h2></div><div><p>Relevé de Notes est une application indépendante développée par Antoine de Padoue SEGLA pour rendre le suivi scolaire plus clair et plus pratique.</p><a href="https://github.com/antoine2010/releve-de-notes">Voir le projet sur GitHub ↗</a></div></div></section>
+    </main>
+    <footer class="site-footer"><div class="shell footer-inner"><b>Relevé de Notes</b><span>© <span id="copyright-year">2026</span> Antoine de Padoue SEGLA</span><a href="https://github.com/antoine2010/releve-de-notes">GitHub ↗</a></div></footer>
+    <script>
+        const releaseUrl = "https://github.com/antoine2010/releve-de-notes/releases/latest/download/ReleveDeNotes_Setup.exe";
+        document.getElementById("copyright-year").textContent = new Date().getFullYear();
+        fetch("./latest.json", { cache: "no-store" }).then(response => {
             if (!response.ok) throw new Error("Version indisponible");
             return response.json();
-        })
-        .then(release => {
-            const url = new URL(release.download_url, window.location.href).href;
-            document.getElementById("version-label").textContent = `Version ${release.version} pour Windows`;
-            document.getElementById("download-status").textContent = `Version ${release.version} · Windows 10 et Windows 11`;
-            document.querySelectorAll("#download-link, #download-link-secondary").forEach(link => link.href = url);
-        })
-        .catch(() => {
-            document.getElementById("download-status").textContent = "Le téléchargement sera disponible après la publication de la première version.";
+        }).then(release => {
+            const version = String(release.version || "").trim();
+            if (!/^\d+\.\d+\.\d+$/.test(version)) throw new Error("Version invalide");
+            document.getElementById("version-label").textContent = "Version " + version + " pour Windows";
+            document.getElementById("download-status").textContent = "Version " + version + " disponible gratuitement. L’installation comprend une courte licence à lire et accepter.";
+            document.querySelectorAll("#download-link, #download-link-secondary").forEach(link => link.href = releaseUrl);
+        }).catch(() => {
+            document.getElementById("download-status").textContent = "Téléchargez la dernière version disponible pour Windows. L’installation comprend une courte licence à lire et accepter.";
         });
-</script>
+    </script>
 </body>
 </html>
-
