@@ -1,6 +1,6 @@
 {
     "version":  "1.1.1",
     "download_url":  "https://github.com/antoine2010/releve-de-notes/releases/latest/download/ReleveDeNotes_Setup.exe",
-    "sha256":  "0688d577b1fee50fb5d662833813b55ac255afb6f3f832a6704b84c102b61db1",
+    "sha256":  "4b069d08d0c416966563b23e2ea5d7f9a47ed56fd10c934373115cfafc1c698e",
     "release_notes":  "Relevé de Notes passe d\u0027un simple tableur S1/S2 à une app PyQt6 complète avec bilan annuel (tableau + graphique), archives JSON, thèmes/langue, et exports HTML/PDF. Le démarrage est désormais plus sobre : bienvenue en bas de fenêtre et moyenne qui monte après un court instant !"
 }
